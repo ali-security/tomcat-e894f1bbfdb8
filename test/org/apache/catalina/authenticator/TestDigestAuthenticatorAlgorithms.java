@@ -208,7 +208,7 @@ public class TestDigestAuthenticatorAlgorithms extends TomcatBaseTest {
     }
 
 
-    private static String buildDigestResponse(String user, String pwd, String uri, String realm, AuthDigest algorithm,
+    static String buildDigestResponse(String user, String pwd, String uri, String realm, AuthDigest algorithm,
             List<String> authHeaders, String nc, String cnonce, String qop) {
 
         // Find auth header with correct algorithm
