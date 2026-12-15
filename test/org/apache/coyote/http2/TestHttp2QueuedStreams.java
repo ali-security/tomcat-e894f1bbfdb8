@@ -422,13 +422,13 @@ public class TestHttp2QueuedStreams extends Http2TestBase {
 
         Context ctxt = getProgrammaticRootContext();
         Tomcat.addServlet(ctxt, "simple", new SimpleServlet());
-        ctxt.addServletMapping("/simple", "simple");
+        ctxt.addServletMappingDecoded("/simple", "simple");
         Tomcat.addServlet(ctxt, "block", new BlockServlet());
-        ctxt.addServletMapping("/block", "block");
+        ctxt.addServletMappingDecoded("/block", "block");
         Tomcat.addServlet(ctxt, "async", new AsyncServlet()).setAsyncSupported(true);
-        ctxt.addServletMapping("/async", "async");
+        ctxt.addServletMappingDecoded("/async", "async");
         Tomcat.addServlet(ctxt, "count", new CountServlet());
-        ctxt.addServletMapping("/count", "count");
+        ctxt.addServletMappingDecoded("/count", "count");
 
         tomcat.start();
     }
